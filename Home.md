@@ -17,7 +17,7 @@ Both quizzes from 07/20/2020 (code correction) and 07/23/2020 (produce output) c
   - Quiz 07/20 was submitted as a PDF.
   - Quiz 07/23 was submitted as a `*.c` file.
 
-The final exam, and final exam practice were written in Visual Studio 2019. The `final/` folder includes the Visual Studio solution files.
+The final exam and final exam practice were written in Visual Studio 2019. The `final/` folder includes the Visual Studio solution files.
 
 ## Course Outline
 
